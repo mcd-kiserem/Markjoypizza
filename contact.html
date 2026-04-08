@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Joy Pizza</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <h1>🍕Joy pizza</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="catering.html">Catering</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- Contact Section -->
+<section class="section contact-section">
+  <h2>Contact Us</h2>
+  <p>We would love to hear from you! Send us a message or reach us through our phone or email.</p>
+
+  <!-- Contact Info -->
+  <div class="contact-info">
+    <p>📞 Phone: 0724908125</p>
+    <p>✉ Email: joypizza2015@gmail.com</p>
+    <p>📍 Address: 30367-00100, Kenya</p>
+  </div>
+
+  <!-- Contact Form -->
+  <form id="contactForm" onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" 
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="btn btn-primary">Send Message</button>required>
+  </form>
+</section>
+
+<script>
+function submitForm(e){
+  e.preventDefault();
+  alert("Thank you! Your message has been sent.");
+  document.getElementById("contactForm").reset();
+}
+</script>
+
+</body>
+</html>
